@@ -1,0 +1,1835 @@
+{
+ "models": [
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "캐스퍼",
+   "kind": "",
+   "model": "캐스퍼",
+   "danawaModels": [
+    {
+     "id": 4086,
+     "name": "캐스퍼(AX1)"
+    },
+    {
+     "id": 4671,
+     "name": "캐스퍼(AX1) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "캐스퍼",
+   "kind": "EV",
+   "model": "캐스퍼 전기차",
+   "danawaModels": [
+    {
+     "id": 4653,
+     "name": "캐스퍼 EV(AX1)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "i30",
+   "kind": "",
+   "model": "i30",
+   "danawaModels": [
+    {
+     "id": 3859,
+     "name": "i30(PD) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아반떼",
+   "kind": "",
+   "model": "아반떼",
+   "danawaModels": [
+    {
+     "id": 3821,
+     "name": "아반떼(CN7)"
+    },
+    {
+     "id": 4455,
+     "name": "더 뉴 아반떼(CN7)"
+    },
+    {
+     "id": 4835,
+     "name": "디 올 뉴 아반떼(CN8)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아반떼",
+   "kind": "N",
+   "model": "아반떼 N",
+   "danawaModels": [
+    {
+     "id": 4564,
+     "name": "더 뉴 아반떼 N(CN7)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉",
+   "kind": "",
+   "model": "아이오닉",
+   "danawaModels": [
+    {
+     "id": 4797,
+     "name": "아이오닉 3(BJ1)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "쏘나타",
+   "kind": "",
+   "model": "쏘나타",
+   "danawaModels": [
+    {
+     "id": 3652,
+     "name": "쏘나타(DN8)"
+    },
+    {
+     "id": 4466,
+     "name": "쏘나타(DN8) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉6",
+   "kind": "",
+   "model": "아이오닉6",
+   "danawaModels": [
+    {
+     "id": 4087,
+     "name": "아이오닉 6(CE)"
+    },
+    {
+     "id": 4746,
+     "name": "아이오닉 6(CE) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉6",
+   "kind": "N",
+   "model": "아이오닉6 N",
+   "danawaModels": [
+    {
+     "id": 4742,
+     "name": "아이오닉 6 N(CE N)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "그랜저",
+   "kind": "",
+   "model": "그랜저",
+   "danawaModels": [
+    {
+     "id": 3737,
+     "name": "더 뉴 그랜저IG"
+    },
+    {
+     "id": 4188,
+     "name": "디 올 뉴 그랜저(GN7)"
+    },
+    {
+     "id": 4802,
+     "name": "더 뉴 그랜저(GN7) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "베뉴",
+   "kind": "",
+   "model": "베뉴",
+   "danawaModels": [
+    {
+     "id": 3654,
+     "name": "베뉴(QX)"
+    },
+    {
+     "id": 4376,
+     "name": "베뉴(QX) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "코나",
+   "kind": "",
+   "model": "코나",
+   "danawaModels": [
+    {
+     "id": 3988,
+     "name": "더 뉴 코나(OS)"
+    },
+    {
+     "id": 4361,
+     "name": "코나(SX2)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "코나",
+   "kind": "EV",
+   "model": "코나 전기차",
+   "danawaModels": [
+    {
+     "id": 4510,
+     "name": "코나 일렉트릭(SX2)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉5",
+   "kind": "",
+   "model": "아이오닉5",
+   "danawaModels": [
+    {
+     "id": 4013,
+     "name": "아이오닉 5(NE)"
+    },
+    {
+     "id": 4624,
+     "name": "아이오닉 5(NE) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉5",
+   "kind": "N",
+   "model": "아이오닉5 N",
+   "danawaModels": [
+    {
+     "id": 4558,
+     "name": "아이오닉 5 N (NE-N)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "투싼",
+   "kind": "",
+   "model": "투싼",
+   "danawaModels": [
+    {
+     "id": 3820,
+     "name": "디 올 뉴 투싼(NX4)"
+    },
+    {
+     "id": 4592,
+     "name": "더 뉴 투싼(NX4) F/L"
+    },
+    {
+     "id": 4757,
+     "name": "디 올 뉴 투싼(NX5)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "넥쏘",
+   "kind": "",
+   "model": "넥쏘",
+   "danawaModels": [
+    {
+     "id": 3564,
+     "name": "넥쏘(FE)"
+    },
+    {
+     "id": 4677,
+     "name": "넥쏘(NH2)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "싼타페",
+   "kind": "",
+   "model": "싼타페",
+   "danawaModels": [
+    {
+     "id": 3853,
+     "name": "더 뉴 싼타페(TM)"
+    },
+    {
+     "id": 4435,
+     "name": "싼타페(MX5)"
+    },
+    {
+     "id": 4865,
+     "name": "싼타페(MX5) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "팰리세이드",
+   "kind": "",
+   "model": "팰리세이드",
+   "danawaModels": [
+    {
+     "id": 4190,
+     "name": "팰리세이드(LX2) F/L"
+    },
+    {
+     "id": 4699,
+     "name": "팰리세이드(LX3)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "아이오닉9",
+   "kind": "",
+   "model": "아이오닉9",
+   "danawaModels": [
+    {
+     "id": 4088,
+     "name": "아이오닉 9(ME1)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "스타리아",
+   "kind": "",
+   "model": "스타리아",
+   "danawaModels": [
+    {
+     "id": 4014,
+     "name": "스타리아(US4)"
+    },
+    {
+     "id": 4765,
+     "name": "스타리아(US4) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "스타리아",
+   "kind": "EV",
+   "model": "스타리아 전기차",
+   "danawaModels": [
+    {
+     "id": 4770,
+     "name": "스타리아 EV(US4)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "포터",
+   "kind": "",
+   "model": "포터",
+   "danawaModels": [
+    {
+     "id": 1901,
+     "name": "포터2(HR)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "포터",
+   "kind": "EV",
+   "model": "포터 전기차",
+   "danawaModels": [
+    {
+     "id": 4399,
+     "name": "포터2 EV(HR)"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "ST1",
+   "kind": "",
+   "model": "ST1",
+   "danawaModels": [
+    {
+     "id": 4626,
+     "name": "ST1"
+    }
+   ]
+  },
+  {
+   "maker": "현대",
+   "board": "hyundai",
+   "chapriceSca": "쏠라티",
+   "kind": "",
+   "model": "쏠라티",
+   "danawaModels": [
+    {
+     "id": 3297,
+     "name": "쏠라티(EU)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "모닝",
+   "kind": "",
+   "model": "모닝",
+   "danawaModels": [
+    {
+     "id": 3871,
+     "name": "모닝 어반(JA)"
+    },
+    {
+     "id": 4554,
+     "name": "더 뉴 모닝(JA)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "레이",
+   "kind": "",
+   "model": "레이",
+   "danawaModels": [
+    {
+     "id": 3548,
+     "name": "더 뉴 레이(TAM)"
+    },
+    {
+     "id": 4689,
+     "name": "더 뉴 레이 F/L(TAM)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "레이",
+   "kind": "EV",
+   "model": "레이 전기차",
+   "danawaModels": [
+    {
+     "id": 4691,
+     "name": "더 레이 EV(TAM)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "K3",
+   "kind": "",
+   "model": "K3",
+   "danawaModels": [
+    {
+     "id": 4057,
+     "name": "더 뉴 K3(BD)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "EV4",
+   "kind": "",
+   "model": "EV4",
+   "danawaModels": [
+    {
+     "id": 4712,
+     "name": "EV4(CT1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "K5",
+   "kind": "",
+   "model": "K5",
+   "danawaModels": [
+    {
+     "id": 3742,
+     "name": "K5(DL3)"
+    },
+    {
+     "id": 4585,
+     "name": "더 뉴 K5(DL3)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "스팅어",
+   "kind": "",
+   "model": "스팅어",
+   "danawaModels": [
+    {
+     "id": 3985,
+     "name": "스팅어 마이스터(CK)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "K8",
+   "kind": "",
+   "model": "K8",
+   "danawaModels": [
+    {
+     "id": 4017,
+     "name": "K8(GL3)"
+    },
+    {
+     "id": 4665,
+     "name": "더 뉴 K8(GL3)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "K9",
+   "kind": "",
+   "model": "K9",
+   "danawaModels": [
+    {
+     "id": 4066,
+     "name": "더 뉴 K9(RJ)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "니로",
+   "kind": "",
+   "model": "니로",
+   "danawaModels": [
+    {
+     "id": 3677,
+     "name": "더 뉴 니로(DE)"
+    },
+    {
+     "id": 4199,
+     "name": "니로 플러스(DE)"
+    },
+    {
+     "id": 4130,
+     "name": "디 올 뉴 니로(SG2)"
+    },
+    {
+     "id": 4775,
+     "name": "더 뉴 니로(SG2)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "니로",
+   "kind": "EV",
+   "model": "니로 전기차",
+   "danawaModels": [
+    {
+     "id": 4396,
+     "name": "디 올 뉴 니로 EV(SG2)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "셀토스",
+   "kind": "",
+   "model": "셀토스",
+   "danawaModels": [
+    {
+     "id": 3699,
+     "name": "셀토스(SP2)"
+    },
+    {
+     "id": 4391,
+     "name": "더 뉴 셀토스(SP2)"
+    },
+    {
+     "id": 4763,
+     "name": "디 올 뉴 셀토스(SP3)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "EV3",
+   "kind": "",
+   "model": "EV3",
+   "danawaModels": [
+    {
+     "id": 4647,
+     "name": "EV3(SV1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "EV5",
+   "kind": "",
+   "model": "EV5",
+   "danawaModels": [
+    {
+     "id": 4499,
+     "name": "EV5(OV1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "EV6",
+   "kind": "",
+   "model": "EV6",
+   "danawaModels": [
+    {
+     "id": 4022,
+     "name": "EV6(CV)"
+    },
+    {
+     "id": 4641,
+     "name": "더 뉴 EV6(CV)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "스포티지",
+   "kind": "",
+   "model": "스포티지",
+   "danawaModels": [
+    {
+     "id": 4069,
+     "name": "디 올 뉴 스포티지(NQ5)"
+    },
+    {
+     "id": 4684,
+     "name": "더 뉴 스포티지(NQ5)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "쏘렌토",
+   "kind": "",
+   "model": "쏘렌토",
+   "danawaModels": [
+    {
+     "id": 3837,
+     "name": "쏘렌토(MQ4)"
+    },
+    {
+     "id": 4563,
+     "name": "더 뉴 쏘렌토(MQ4)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "모하비",
+   "kind": "",
+   "model": "모하비",
+   "danawaModels": [
+    {
+     "id": 3700,
+     "name": "모하비 더 마스터(HM)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "EV9",
+   "kind": "",
+   "model": "EV9",
+   "danawaModels": [
+    {
+     "id": 4128,
+     "name": "EV9(MV1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "카니발",
+   "kind": "",
+   "model": "카니발",
+   "danawaModels": [
+    {
+     "id": 3910,
+     "name": "카니발(KA4)"
+    },
+    {
+     "id": 4586,
+     "name": "더 뉴 카니발(KA4)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "pv5",
+   "kind": "",
+   "model": "PV5",
+   "danawaModels": [
+    {
+     "id": 4714,
+     "name": "PV5(SW1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "타스만",
+   "kind": "",
+   "model": "타스만",
+   "danawaModels": [
+    {
+     "id": 4686,
+     "name": "타스만(TK1)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "봉고3",
+   "kind": "",
+   "model": "봉고3",
+   "danawaModels": [
+    {
+     "id": 3772,
+     "name": "더 뉴 봉고 3(PU)"
+    }
+   ]
+  },
+  {
+   "maker": "기아",
+   "board": "kia",
+   "chapriceSca": "봉고3",
+   "kind": "EV",
+   "model": "봉고3 전기차",
+   "danawaModels": [
+    {
+     "id": 4404,
+     "name": "봉고 3 EV(PU)"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "G70",
+   "kind": "",
+   "model": "G70",
+   "danawaModels": [
+    {
+     "id": 3995,
+     "name": "더 뉴 G70(IK) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "G80",
+   "kind": "",
+   "model": "G80",
+   "danawaModels": [
+    {
+     "id": 3656,
+     "name": "G80(RG3)"
+    },
+    {
+     "id": 4603,
+     "name": "G80(RG3) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "G80",
+   "kind": "EV",
+   "model": "G80 전기차",
+   "danawaModels": [
+    {
+     "id": 4401,
+     "name": "G80 EV(RG3)"
+    },
+    {
+     "id": 4660,
+     "name": "G80 EV(RG3) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "G90",
+   "kind": "",
+   "model": "G90",
+   "danawaModels": [
+    {
+     "id": 4016,
+     "name": "G90(RS4)"
+    },
+    {
+     "id": 4867,
+     "name": "G90(RS4) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "GV60",
+   "kind": "",
+   "model": "GV60",
+   "danawaModels": [
+    {
+     "id": 4015,
+     "name": "GV60(JW)"
+    },
+    {
+     "id": 4701,
+     "name": "GV60(JW) F/L"
+    },
+    {
+     "id": 4761,
+     "name": "GV60(JW) MAGMA"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "GV70",
+   "kind": "",
+   "model": "GV70",
+   "danawaModels": [
+    {
+     "id": 3849,
+     "name": "GV70(JK1)"
+    },
+    {
+     "id": 4609,
+     "name": "GV70(JK1) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "GV70",
+   "kind": "EV",
+   "model": "GV70 전기차",
+   "danawaModels": [
+    {
+     "id": 4403,
+     "name": "GV70 EV(JK1)"
+    },
+    {
+     "id": 4705,
+     "name": "GV70 EV(JK1) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "GV80",
+   "kind": "",
+   "model": "GV80",
+   "danawaModels": [
+    {
+     "id": 3657,
+     "name": "GV80(JX1)"
+    },
+    {
+     "id": 4465,
+     "name": "GV80(JX1) F/L"
+    }
+   ]
+  },
+  {
+   "maker": "제네시스",
+   "board": "genesis",
+   "chapriceSca": "GV90",
+   "kind": "",
+   "model": "GV90",
+   "danawaModels": [
+    {
+     "id": 4608,
+     "name": "GV90(JG1)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "티볼리",
+   "kind": "",
+   "model": "티볼리",
+   "danawaModels": [
+    {
+     "id": 3723,
+     "name": "베리 뉴 티볼리(X150)"
+    },
+    {
+     "id": 4545,
+     "name": "더 뉴 티볼리(X170)"
+    },
+    {
+     "id": 4001,
+     "name": "티볼리 에어(X150)"
+    },
+    {
+     "id": 4546,
+     "name": "더 뉴 티볼리 에어(X173)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "코란도",
+   "kind": "",
+   "model": "코란도",
+   "danawaModels": [
+    {
+     "id": 4089,
+     "name": "코란도 이모션(E100)"
+    },
+    {
+     "id": 3635,
+     "name": "코란도(C300)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "코란도",
+   "kind": "EV",
+   "model": "코란도 전기차",
+   "danawaModels": [
+    {
+     "id": 4605,
+     "name": "코란도 EV(E100)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "토레스",
+   "kind": "",
+   "model": "토레스",
+   "danawaModels": [
+    {
+     "id": 4092,
+     "name": "토레스(J100)"
+    },
+    {
+     "id": 4646,
+     "name": "더 뉴 토레스(J116/J140)"
+    },
+    {
+     "id": 4807,
+     "name": "뉴 토레스(J150)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "액티언",
+   "kind": "",
+   "model": "액티언",
+   "danawaModels": [
+    {
+     "id": 4622,
+     "name": "액티언(J120)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "토레스",
+   "kind": "EV",
+   "model": "토레스 전기차",
+   "danawaModels": [
+    {
+     "id": 4492,
+     "name": "토레스 EVX(U100)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "렉스턴",
+   "kind": "",
+   "model": "렉스턴",
+   "danawaModels": [
+    {
+     "id": 4006,
+     "name": "올 뉴 렉스턴(Y450)"
+    },
+    {
+     "id": 4518,
+     "name": "렉스턴 뉴 아레나(Y461)"
+    },
+    {
+     "id": 4866,
+     "name": "렉스턴 PHEV(SE10)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "렉스턴스포츠",
+   "kind": "",
+   "model": "렉스턴스포츠",
+   "danawaModels": [
+    {
+     "id": 4050,
+     "name": "렉스턴 스포츠(Q250)"
+    },
+    {
+     "id": 4519,
+     "name": "뉴 렉스턴 스포츠 (Q250)"
+    },
+    {
+     "id": 4051,
+     "name": "렉스턴 스포츠 칸(Q250)"
+    },
+    {
+     "id": 4520,
+     "name": "뉴 렉스턴 스포츠 칸 (Q250)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "무쏘",
+   "kind": "",
+   "model": "무쏘",
+   "danawaModels": [
+    {
+     "id": 4716,
+     "name": "무쏘 스포츠 (Q250)"
+    },
+    {
+     "id": 4717,
+     "name": "무쏘 칸(Q250)"
+    },
+    {
+     "id": 4766,
+     "name": "무쏘(Q300)"
+    }
+   ]
+  },
+  {
+   "maker": "KG모빌리티",
+   "board": "ssangyong",
+   "chapriceSca": "무쏘",
+   "kind": "EV",
+   "model": "무쏘 전기차",
+   "danawaModels": [
+    {
+     "id": 4666,
+     "name": "무쏘 EV(O100)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "트위지",
+   "kind": "",
+   "model": "트위지",
+   "danawaModels": [
+    {
+     "id": 3446,
+     "name": "트위지"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "SM6",
+   "kind": "",
+   "model": "SM6",
+   "danawaModels": [
+    {
+     "id": 3979,
+     "name": "더 뉴 SM6(LFD)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "아르카나-XM3",
+   "kind": "",
+   "model": "아르카나-XM3",
+   "danawaModels": [
+    {
+     "id": 3701,
+     "name": "XM3(LJL)"
+    },
+    {
+     "id": 4560,
+     "name": "아르카나(LJL)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "세닉",
+   "kind": "EV",
+   "model": "세닉 전기차",
+   "danawaModels": [
+    {
+     "id": 4632,
+     "name": "세닉 E-테크 일렉트릭"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "QM6",
+   "kind": "",
+   "model": "QM6",
+   "danawaModels": [
+    {
+     "id": 4008,
+     "name": "뉴 QM6(HZG)"
+    },
+    {
+     "id": 4483,
+     "name": "더 뉴 QM6 F/L(HZG)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "그랑콜레오스",
+   "kind": "",
+   "model": "그랑콜레오스",
+   "danawaModels": [
+    {
+     "id": 4659,
+     "name": "그랑 콜레오스(Aurora 1)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "필랑트",
+   "kind": "",
+   "model": "필랑트",
+   "danawaModels": [
+    {
+     "id": 4772,
+     "name": "필랑트(Aurora 2)"
+    }
+   ]
+  },
+  {
+   "maker": "르노코리아",
+   "board": "renault",
+   "chapriceSca": "마스터",
+   "kind": "",
+   "model": "마스터",
+   "danawaModels": [
+    {
+     "id": 3861,
+     "name": "뉴 마스터"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "스파크",
+   "kind": "",
+   "model": "스파크",
+   "danawaModels": [
+    {
+     "id": 3594,
+     "name": "더 뉴 스파크(M400)"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "볼트",
+   "kind": "",
+   "model": "볼트",
+   "danawaModels": [
+    {
+     "id": 4080,
+     "name": "뉴 볼트 EV"
+    },
+    {
+     "id": 3756,
+     "name": "볼트 EUV"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "말리부",
+   "kind": "",
+   "model": "말리부",
+   "danawaModels": [
+    {
+     "id": 3603,
+     "name": "더 뉴 말리부(V400)"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "트랙스",
+   "kind": "",
+   "model": "트랙스",
+   "danawaModels": [
+    {
+     "id": 3397,
+     "name": "더 뉴 트랙스(U200)"
+    },
+    {
+     "id": 4429,
+     "name": "트랙스 크로스오버(9BQC)"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "트레일블레이저",
+   "kind": "",
+   "model": "트레일블레이저",
+   "danawaModels": [
+    {
+     "id": 3754,
+     "name": "트레일블레이저(9BYC)"
+    },
+    {
+     "id": 4474,
+     "name": "더 뉴 트레일블레이저(9BYC)"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "이쿼녹스",
+   "kind": "",
+   "model": "이쿼녹스",
+   "danawaModels": [
+    {
+     "id": 3851,
+     "name": "더 넥스트 이쿼녹스"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "이쿼녹스",
+   "kind": "EV",
+   "model": "이쿼녹스 전기차",
+   "danawaModels": [
+    {
+     "id": 4154,
+     "name": "이쿼녹스 EV"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "트래버스",
+   "kind": "",
+   "model": "트래버스",
+   "danawaModels": [
+    {
+     "id": 3863,
+     "name": "더 뉴 트래버스"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "타호",
+   "kind": "",
+   "model": "타호",
+   "danawaModels": [
+    {
+     "id": 3846,
+     "name": "타호"
+    }
+   ]
+  },
+  {
+   "maker": "쉐보레",
+   "board": "gm",
+   "chapriceSca": "콜로라도",
+   "kind": "",
+   "model": "콜로라도",
+   "danawaModels": [
+    {
+     "id": 3864,
+     "name": "리얼 뉴 콜로라도"
+    },
+    {
+     "id": 4395,
+     "name": "올 뉴 콜로라도"
+    }
+   ]
+  }
+ ],
+ "excluded": [
+  {
+   "id": 3398,
+   "name": "i30(PD)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3547,
+   "name": "벨로스터(JS)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3598,
+   "name": "벨로스터 N(JS)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 4078,
+   "name": "아반떼 N(CN7)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3326,
+   "name": "아이오닉 HEV(AE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3353,
+   "name": "아이오닉 EV(AE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3452,
+   "name": "아이오닉 PHEV(AE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3655,
+   "name": "아이오닉(AE) F/L",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3720,
+   "name": "아이오닉 EV(AE) F/L",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3151,
+   "name": "LF쏘나타",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3193,
+   "name": "LF쏘나타 HEV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3284,
+   "name": "LF쏘나타 PHEV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3458,
+   "name": "LF쏘나타 뉴 라이즈",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3482,
+   "name": "LF쏘나타 뉴 라이즈 HEV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3506,
+   "name": "LF쏘나타 뉴 라이즈PHEV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3332,
+   "name": "그랜저IG",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3443,
+   "name": "그랜저IG HEV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3445,
+   "name": "코나(OS)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3555,
+   "name": "코나 EV(OS)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 4042,
+   "name": "코나 N(OS)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3250,
+   "name": "투싼(TL)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3567,
+   "name": "투싼(TL) F/L",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3498,
+   "name": "싼타페(TM)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3563,
+   "name": "팰리세이드(LX2)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 2009,
+   "name": "스타렉스(TQ)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3509,
+   "name": "더 뉴 그랜드 스타렉스(TQ)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3333,
+   "name": "올 뉴 모닝(JA)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 2183,
+   "name": "레이(TAM)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3144,
+   "name": "레이 EV(TAM)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3551,
+   "name": "올 뉴 K3(BD)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3628,
+   "name": "K3 GT(BD)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3617,
+   "name": "쏘울 부스터(SK3)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3651,
+   "name": "쏘울 부스터 EV(SK3)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3260,
+   "name": "K5(JF)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3314,
+   "name": "K5 HEV(JF)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3390,
+   "name": "K5 PHEV(JF)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3566,
+   "name": "더 뉴 K5(JF)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3595,
+   "name": "더 뉴 K5 HEV(JF)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3423,
+   "name": "스팅어(CK)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3323,
+   "name": "올 뉴 K7(YG)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3415,
+   "name": "올 뉴 K7 HEV(YG)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3722,
+   "name": "K7 프리미어(YG)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3542,
+   "name": "더 K9(RJ)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3320,
+   "name": "니로(DE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3469,
+   "name": "니로 PHEV(DE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3472,
+   "name": "니로 EV(DE)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3298,
+   "name": "더 SUV 스포티지(QL)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3560,
+   "name": "스포티지 더 볼드(QL)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 2032,
+   "name": "모하비(HM)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3334,
+   "name": "더 뉴 모하비(HM)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 1907,
+   "name": "봉고 3(PU)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3444,
+   "name": "G70(IK)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3316,
+   "name": "EQ900(HI)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3602,
+   "name": "G90(HI)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3419,
+   "name": "G4 렉스턴(Y400)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3544,
+   "name": "렉스턴 스포츠(Q200)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3659,
+   "name": "렉스턴 스포츠 칸(Q200)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3835,
+   "name": "조에",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3319,
+   "name": "SM6(LFD)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3870,
+   "name": "캡처",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3364,
+   "name": "QM6(HZG)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3732,
+   "name": "더 뉴 QM6(HZG)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3629,
+   "name": "마스터",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3255,
+   "name": "더 넥스트 스파크(M400)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3424,
+   "name": "볼트 EV",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3359,
+   "name": "올 뉴 말리부(V400)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3373,
+   "name": "카마로 SS",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3633,
+   "name": "더 뉴 카마로 SS",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3054,
+   "name": "트랙스(U200)",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3552,
+   "name": "이쿼녹스",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3543,
+   "name": "트래버스",
+   "why": "2022년형 이후 없음"
+  },
+  {
+   "id": 3686,
+   "name": "콜로라도",
+   "why": "2022년형 이후 없음"
+  }
+ ],
+ "check": [
+  {
+   "chapriceSca": "그랜저",
+   "id": 3737,
+   "name": "더 뉴 그랜저IG",
+   "why": "이름에 'ig'이(가) 남음"
+  },
+  {
+   "chapriceSca": "아이오닉",
+   "id": 4797,
+   "name": "아이오닉 3(BJ1)",
+   "why": "이름에 '3'이(가) 남음"
+  },
+  {
+   "chapriceSca": "모닝",
+   "id": 3871,
+   "name": "모닝 어반(JA)",
+   "why": "이름에 '어반'이(가) 남음"
+  },
+  {
+   "chapriceSca": "스팅어",
+   "id": 3985,
+   "name": "스팅어 마이스터(CK)",
+   "why": "이름에 '마이스터'이(가) 남음"
+  },
+  {
+   "chapriceSca": "니로",
+   "id": 4199,
+   "name": "니로 플러스(DE)",
+   "why": "이름에 '플러스'이(가) 남음"
+  },
+  {
+   "chapriceSca": "GV60",
+   "id": 4761,
+   "name": "GV60(JW) MAGMA",
+   "why": "이름에 'magma'이(가) 남음"
+  },
+  {
+   "chapriceSca": "티볼리",
+   "id": 4001,
+   "name": "티볼리 에어(X150)",
+   "why": "이름에 '에어'이(가) 남음"
+  },
+  {
+   "chapriceSca": "티볼리",
+   "id": 4546,
+   "name": "더 뉴 티볼리 에어(X173)",
+   "why": "이름에 '에어'이(가) 남음"
+  },
+  {
+   "chapriceSca": "코란도",
+   "id": 4089,
+   "name": "코란도 이모션(E100)",
+   "why": "이름에 '이모션'이(가) 남음"
+  },
+  {
+   "chapriceSca": "토레스",
+   "id": 4492,
+   "name": "토레스 EVX(U100)",
+   "why": "이름에 'x'이(가) 남음"
+  },
+  {
+   "chapriceSca": "렉스턴",
+   "id": 4518,
+   "name": "렉스턴 뉴 아레나(Y461)",
+   "why": "이름에 '뉴아레나'이(가) 남음"
+  },
+  {
+   "chapriceSca": "무쏘",
+   "id": 4716,
+   "name": "무쏘 스포츠 (Q250)",
+   "why": "이름에 '스포츠'이(가) 남음"
+  },
+  {
+   "chapriceSca": "렉스턴스포츠",
+   "id": 4051,
+   "name": "렉스턴 스포츠 칸(Q250)",
+   "why": "이름에 '칸'이(가) 남음"
+  },
+  {
+   "chapriceSca": "렉스턴스포츠",
+   "id": 4520,
+   "name": "뉴 렉스턴 스포츠 칸 (Q250)",
+   "why": "이름에 '칸'이(가) 남음"
+  },
+  {
+   "chapriceSca": "무쏘",
+   "id": 4717,
+   "name": "무쏘 칸(Q250)",
+   "why": "이름에 '칸'이(가) 남음"
+  },
+  {
+   "chapriceSca": "세닉",
+   "id": 4632,
+   "name": "세닉 E-테크 일렉트릭",
+   "why": "이름에 'e테크'이(가) 남음"
+  },
+  {
+   "chapriceSca": "트랙스",
+   "id": 4429,
+   "name": "트랙스 크로스오버(9BQC)",
+   "why": "이름에 '크로스오버'이(가) 남음"
+  },
+  {
+   "chapriceSca": "볼트",
+   "id": 3756,
+   "name": "볼트 EUV",
+   "why": "이름에 'euv'이(가) 남음"
+  }
+ ]
+}
