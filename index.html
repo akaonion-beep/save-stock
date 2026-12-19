@@ -152,7 +152,7 @@ function promoLine(c){const g=PG?.cars?.[String(c.id)],x=FR?.cars?.[String(c.id)
 document.addEventListener('click',e=>{if(e.target.closest&&e.target.closest('#frToggle,#frMode'))toggleFR();});
 // 선택옵션: 롯데 기록이 먼저, 없으면 출고 무렵 가격표와 신차가로 계산한 값을 밝혀 적는다 (2026-12-19)
 function paidText(c){const tag='<i class="opt-calc" title="롯데 자료에 품목이 없어, 출고 무렵 제조사 가격표와 신차가를 맞춰 계산했어요. 실제 출고 품목과 다를 수 있어요.">가격표로 계산</i>',p=c.paidCalc,j=a=>(a||[]).map(esc).join(' · ');
- if(c.paidOpts.length)return j(c.paidOpts);
+ if(c.paidOpts.length)return j(c.paidOpts)+(c.paidSrc?'<i class="opt-calc">'+esc(c.paidSrc)+'</i>':'');
  if(p?.k==='one')return j(p.items)+tag;
  if(p?.k==='none'||c.paidState==='none')return '추가 옵션 없음'+tag;
  if(p?.k==='some'){const a=(p.alt||[]).map(esc);return [j(p.items),a.length>1?'('+a.join(' 또는 ')+')':a[0]].filter(Boolean).join(' · ')+tag;}
