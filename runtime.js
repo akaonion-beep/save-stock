@@ -344,7 +344,7 @@ async function collectPriceBasis(id,maintenance,onVehicleInfo){
  const read=async (c,cachedOnly=false,again=false)=>{
   let price;
   try{price=await source.requestQuote(c,cachedOnly);}
-  catch(error){/* 2026-12-18 48개월은 새로 생긴 기간: 한 대가 실패해도 전체 가격 발행을 막지 않음 (한 번 더 해보고 '미확인'으로 둠) */if(c.term==='48')return again?undefined:read(c,cachedOnly,true);quotes.readError ||= error;return;}if(price===null)return;const q={id,priceChecked:true,code:priceCode(c),conditions:c,term:Number(c.term),maintenance:{J0:'실속정비',A0:'고급형'}[maintenance],price:price>0?price:null,status:price>0?'available':'unavailable',checkedAt:new Date().toISOString(),insuranceVerified:source.insuranceVerified};quotes.push(q);return q;};
+  catch(error){/* 2026-12-18 48개월은 새로 생긴 기간: 한 대가 실패해도 전체 가격 발행을 막지 않음 (한 번 더 해보고 '미확인'으로 둠) */if(c.term==='48'||c.distance==='03')return again?undefined:read(c,cachedOnly,true);quotes.readError ||= error;return;}if(price===null)return;const q={id,priceChecked:true,code:priceCode(c),conditions:c,term:Number(c.term),maintenance:{J0:'실속정비',A0:'고급형'}[maintenance],price:price>0?price:null,status:price>0?'available':'unavailable',checkedAt:new Date().toISOString(),insuranceVerified:source.insuranceVerified};quotes.push(q);return q;};
  // Eight anchors per period: exact mileage points and one-axis corrections.
  // Resolve the four standard period quotes. Extra anchors only read already-calculated prices.
  const periods=['30','24','36','48','12'].map(term=>({term,distance:'02',advance:'0',deposit:'0',age:'35',maintenance}));
