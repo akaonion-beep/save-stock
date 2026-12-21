@@ -351,7 +351,8 @@ async function collectPriceBasis(id,maintenance,onVehicleInfo){
  const probes=periods.flatMap(c=>[c,{...c,distance:'01'}]);
  for(let i=0;i<probes.length;i+=4)await Promise.all(probes.slice(i,i+4).map(c=>read(c,c.distance!=='02')));
  const more=periods.filter(c=>quotes.some(q=>q.code===priceCode(c)&&q.price>0)).flatMap(c=>[{distance:'07'},{distance:'03'},{advance:'15'},{deposit:'15'},{age:'26'},{age:'30'}].map(v=>({...c,...v})));
- for(let i=0;i<more.length;i+=4)await Promise.all(more.slice(i,i+4).map(c=>read(c,true)));
+ const three=Number(String(source.info.mileage??0).replace(/,/g,''))>=120000?null:['30','24','36','48','12'].find(t=>quotes.some(q=>q.conditions.term===t&&q.conditions.distance==='02'&&q.price>0));
+ for(let i=0;i<more.length;i+=4)await Promise.all(more.slice(i,i+4).map(c=>read(c,!(c.distance==='03'&&c.term===three))));
  // An empty combination is a contract-period issue only when that period's baseline is empty too.
  const baselineOf=q=>quotes.find(o=>o.conditions.term===q.conditions.term&&o.conditions.distance==='02'&&o.conditions.advance==='0'&&o.conditions.deposit==='0'&&o.conditions.age==='35');
  for(const q of quotes)if(!q.price&&baselineOf(q)?.status==='unavailable'&&!quotes.some(other=>other.conditions.term===q.conditions.term&&other.price>0)){const alt=quotes.find(other=>other.price>0&&other.conditions.term!==q.conditions.term&&['distance','advance','deposit','age','maintenance'].every(k=>other.conditions[k]===q.conditions[k]));if(alt){q.status='period_unavailable';q.availableTerm=alt.term;}}
