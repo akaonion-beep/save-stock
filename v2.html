@@ -169,7 +169,7 @@ function renderCards(cars){const grid=$('grid');if(!cars.length){grid.innerHTML=
  const date=photo.querySelector('.listing-date'),nextDate=updatedCard.querySelector('.listing-date');
  if(date&&nextDate)date.replaceWith(nextDate);else if(nextDate)photo.append(nextDate);else date?.remove();
  if(c.busy&&!badge)photo.append(updatedCard.querySelector('.busy-label'));
- if(!c.busy&&badge)badge.remove();
+ if(!c.busy&&badge)badge.remove();for(const s of ['.photo-badges','.top-tags']){const o=photo.querySelector(s),n=updatedCard.querySelector(s);if(o&&n)o.replaceWith(n);else if(n)photo.append(n);else o?.remove();}/* 2026-12-29: 첫 화면 데이터엔 스마트키·선루프가 없어 배지가 빠지던 문제 */
  const img=node.querySelector('img');if(img.getAttribute('src')!==c.image)img.src=c.image;node._signature=signature;}
  if(grid.children[index]!==node)grid.insertBefore(node,grid.children[index]||null);});}
 const inventoryClock=new Intl.DateTimeFormat('sv-SE',{timeZone:'Asia/Seoul',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
